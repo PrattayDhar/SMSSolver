@@ -1,0 +1,19 @@
+{
+  "name": "SMSSolver",
+  "version": "1.0.0",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start"
+  },
+  "dependencies": {
+    "axios": "^1.5.0",
+    "expo": "^48.0.0",
+    "expo-application": "^5.0.0",
+    "@react-native-async-storage/async-storage": "^1.17.11",
+    "react": "18.2.0",
+    "react-native": "0.71.8"
+  },
+  "devDependencies": {
+    "@expo/config-plugins": "^6.0.0"
+  }
+}
